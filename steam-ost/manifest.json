@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 2,
+  "apiVersion": "2.1",
+  "id": "steam",
+  "version": "1.0.0",
+  "kind": "third-party",
+  "publisher": "Local OST Tools",
+  "requiresHost": ">=2.1 <3.0",
+  "requiresClient": ">=2.1.0 <3.0.0",
+  "entry": {
+    "file": "plugin.cjs",
+    "size": 3690,
+    "sha256": "abad146ad2df40790f261fd5010e32161714872fe9ee9546313eda76e5ed6a7c"
+  },
+  "files": [
+    {
+      "path": "library.cjs",
+      "size": 7373,
+      "sha256": "baa5beef4bc1f768f2c7674cdaf4314ec96d2f8e23b6396725cde53e1cc3cc17"
+    },
+    {
+      "path": "stream.cjs",
+      "size": 3180,
+      "sha256": "70a617ab12e622a10e6d7c8fdfba60a29c15c1d9bd1f46f0c0e1627d02b2b204"
+    },
+    {
+      "path": "tags.cjs",
+      "size": 4972,
+      "sha256": "b662a1de9f7fd551bfb5d90e0603bf257ffcd1783e943184df43d507410ba148"
+    }
+  ],
+  "runtime": {
+    "platforms": [
+      "windows"
+    ],
+    "hosting": [
+      "module"
+    ]
+  },
+  "display": {
+    "name": "Steam 原声带",
+    "label": "STEAM OST",
+    "detail": "发现中查看已下载的专辑，搜索 steam 查看全部曲目",
+    "order": 55
+  },
+  "capabilities": {
+    "search": true,
+    "suggest": true,
+    "detail": true,
+    "playback": true,
+    "discover": true,
+    "account": false,
+    "login": false,
+    "lyrics": false
+  },
+  "operations": {
+    "search": true,
+    "suggest": true,
+    "detail": true,
+    "songs": true,
+    "playback": true,
+    "discover": true,
+    "catalog": true,
+    "artistAlbums": true
+  },
+  "library": {
+    "columns": [
+      "搜索结果"
+    ],
+    "sourceOrder": [
+      0
+    ],
+    "visibleLanes": [
+      0
+    ],
+    "lanes": 1,
+    "playlistEditableRule": "none"
+  },
+  "quality": {
+    "default": "original",
+    "options": [
+      {
+        "id": "original",
+        "label": "本地最佳音质",
+        "tier": "original"
+      }
+    ]
+  },
+  "search": {
+    "enabled": true,
+    "suggest": true,
+    "maxQueryLength": 100
+  },
+  "discover": {
+    "enabled": true,
+    "defaultTab": "playlists",
+    "tabs": [
+      {
+        "id": "playlists",
+        "label": "已下载专辑"
+      },
+      {
+        "id": "new-songs",
+        "label": "全部曲目"
+      }
+    ]
+  },
+  "media": {
+    "hosts": [
+      "127.0.0.1"
+    ],
+    "coverHosts": [
+      "shared.fastly.steamstatic.com"
+    ],
+    "allowHttp": true,
+    "schemePolicy": "http-or-https"
+  },
+  "cache": {
+    "namespace": "steam",
+    "version": "1.0.0",
+    "ttlByOperation": {
+      "search": 0,
+      "songs": 0,
+      "detail": 0,
+      "playback": 0,
+      "discover": 0,
+      "suggest": 0
+    },
+    "diskOperations": []
+  }
+}

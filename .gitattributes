@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Keep the exact bytes hashed in the v1.0.0 manifest.
+steam-ost/*.cjs -text diff
+*.rhineplugin binary
